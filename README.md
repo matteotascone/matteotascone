@@ -18,12 +18,12 @@ flowchart LR
 
 | Project | Problem solved | Honest outcome |
 |---|---|---|
-| [Approval Automation (Human-in-the-Loop)](https://mtascone92-boop.github.io/matteo-ai-portfolio/work/approval-automation/) | Owners want AI drafts without the risk of something wrong going out or breaking silently | Built and tested on n8n + Telegram: 1 tap to approve, 0 messages sent without approval, 2 alerts on every failure |
-| [AI Assistant on your own pages](https://mtascone92-boop.github.io/matteo-ai-portfolio/work/ai-assistant/) | Firms get the same client questions daily but can't risk an AI that makes things up | Demo: every answer cites its source; when the answer isn't there, it drafts an email instead of guessing |
-| [n8n Operations Demos](https://mtascone92-boop.github.io/matteo-ai-portfolio/agencies/) | Leads, no-shows and weekly reports slipping through the cracks in SMEs | 3 workflows (speed-to-lead, no-show recovery, weekly report) run with sample data; not yet delivered to a client |
-| [Energy Calculator](https://mtascone92-boop.github.io/matteo-ai-portfolio/work/energy-calculator/) | Small rentals pay for lights and air-con in empty rooms without seeing where the money goes | Working page, 16 countries: monthly saving, device cost and payback (example: 6.8 months) |
+| [Approval Automation (Human-in-the-Loop)](https://matteotascone.github.io/matteo-ai-portfolio/work/approval-automation/) | Owners want AI drafts without the risk of something wrong going out or breaking silently | Built and tested on n8n + Telegram: 1 tap to approve, 0 messages sent without approval, 2 alerts on every failure |
+| [AI Assistant on your own pages](https://matteotascone.github.io/matteo-ai-portfolio/work/ai-assistant/) | Firms get the same client questions daily but can't risk an AI that makes things up | Demo: every answer cites its source; when the answer isn't there, it drafts an email instead of guessing |
+| [n8n Operations Demos](https://matteotascone.github.io/matteo-ai-portfolio/agencies/) | Leads, no-shows and weekly reports slipping through the cracks in SMEs | 3 workflows (speed-to-lead, no-show recovery, weekly report) run with sample data; not yet delivered to a client |
+| [Energy Calculator](https://matteotascone.github.io/matteo-ai-portfolio/work/energy-calculator/) | Small rentals pay for lights and air-con in empty rooms without seeing where the money goes | Working page, 16 countries: monthly saving, device cost and payback (example: 6.8 months) |
 
-➡️ All case studies: [mtascone92-boop.github.io/matteo-ai-portfolio](https://mtascone92-boop.github.io/matteo-ai-portfolio/)
+➡️ All case studies: [matteotascone.github.io/matteo-ai-portfolio](https://matteotascone.github.io/matteo-ai-portfolio/)
 
 ## Core stack & strengths
 
@@ -33,6 +33,6 @@ flowchart LR
 
 ## Contact
 
-- 🌐 Live Portfolio: https://mtascone92-boop.github.io/matteo-ai-portfolio/
+- 🌐 Live Portfolio: https://matteotascone.github.io/matteo-ai-portfolio/
 - 💼 LinkedIn: https://www.linkedin.com/in/matteo-tascone
 - ✉️ Email: mtascone92@gmail.com
