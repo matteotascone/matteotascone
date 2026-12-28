@@ -1,8 +1,10 @@
 # Hi, I'm Matteo Tascone
 
-**AI Operations, Process Analysis & Automation Builder** · Milan, Italy
+**AI Operations, Process Analysis & Automation · Customer Success, Onboarding & Training** · Milan, Italy
 
-Ex Bid & Proposal Specialist @ Leonardo Helicopters (3 yrs, international proposals) · 7 yrs 5-star hospitality operations in London (bilingual IT/EN) · Building practical, human-in-the-loop AI & n8n workflows for tech teams and SMEs.
+Ex Bid & Proposal Specialist @ Leonardo Helicopters (3 yrs, international proposals) · 7 yrs 5-star hospitality operations in London · Native Italian speaker with excellent English, gained over 7 years working in London · Building practical, human-in-the-loop AI & n8n workflows for tech teams and SMEs.
+
+I work across AI, analysis and problem solving, and I also bring that operations background to Customer Success, onboarding and training. Italian teaching on Preply.
 
 ## How I work
 
@@ -27,7 +29,9 @@ flowchart LR
 
 ## Core stack & strengths
 
-**Operations & Analysis** — Requirements analysis · Bid & proposal coordination · Cost estimation support · Process optimization · Cross-functional coordination
+**Operations & Analysis** — Requirements analysis · Bid & proposal coordination · Cost estimation support · Process optimization · Cross-functional coordination · Problem solving
+
+**Customer Success, Onboarding & Training** — Customer-facing hospitality operations · Italian teaching on Preply
 
 **AI & Automation** — `n8n` · `Python` (research, documentation & verification workflows) · LLM prompting · Human-in-the-loop QA · Microsoft 365 & Excel
 
