@@ -1,42 +1,25 @@
-# Hi, I'm Matteo Tascone
+# Matteo Tascone
 
-**AI Operations, Process Analysis & Automation · Customer Success, Onboarding & Training** · Milan, Italy
+**Customer Success, CRM implementation & onboarding** · Milan and nearby, Italy
 
-Ex Bid & Proposal Specialist @ Leonardo Helicopters (3 yrs, international proposals) · 7 yrs 5-star hospitality operations in London · Native Italian speaker with excellent English, gained over 7 years working in London · Building practical, human-in-the-loop AI & n8n workflows for tech teams and SMEs.
+I’m looking for a role where I can meet customers on site, understand how their team works, help configure CRM or SaaS software and train people to use it. My projects explore how process analysis and AI can help with everyday decisions, from assigning a new enquiry to reviewing a draft reply.
 
-I work across AI, analysis and problem solving, and I also bring that operations background to Customer Success, onboarding and training. Italian teaching on Preply.
+**[Try the CRM handover simulation](https://matteotascone.github.io/matteo-ai-portfolio/en.html#crm)** · [Portfolio in italiano](https://matteotascone.github.io/matteo-ai-portfolio/)
 
-## How I work
+## Experience
 
-```mermaid
-flowchart LR
-    A[Intake & Discovery] --> B["Process Audit (80/20)"]
-    B --> C[Rapid Prototype]
-    C --> D[Human-in-the-Loop QA]
-    D --> E[Delivery & Monitoring]
-```
+- **Leonardo Helicopters** · Three years as a Bid & Proposal Specialist working on international proposals, requirements analysis and coordination across teams. I’m also open to roles in helicopters and aerospace.
+- **Hospitality** · Twelve years in customer-facing operations, including supervisor and manager roles.
+- **Teaching** · I teach Italian on Preply.
 
-## Featured projects
+Native Italian speaker with excellent English, gained over 7 years working in London.
 
-| Project | Problem solved | Honest outcome |
-|---|---|---|
-| [Approval Automation (Human-in-the-Loop)](https://matteotascone.github.io/matteo-ai-portfolio/work/approval-automation/) | Owners want AI drafts without the risk of something wrong going out or breaking silently | Built and tested on n8n + Telegram: 1 tap to approve, 0 messages sent without approval, 2 alerts on every failure |
-| [AI Assistant on your own pages](https://matteotascone.github.io/matteo-ai-portfolio/work/ai-assistant/) | Firms get the same client questions daily but can't risk an AI that makes things up | Demo: every answer cites its source; when the answer isn't there, it drafts an email instead of guessing |
-| [n8n Operations Demos](https://matteotascone.github.io/matteo-ai-portfolio/agencies/) | Leads, no-shows and weekly reports slipping through the cracks in SMEs | 3 workflows (speed-to-lead, no-show recovery, weekly report) run with sample data; not yet delivered to a client |
-| [Energy Calculator](https://matteotascone.github.io/matteo-ai-portfolio/work/energy-calculator/) | Small rentals pay for lights and air-con in empty rooms without seeing where the money goes | Working page, 16 countries: monthly saving, device cost and payback (example: 6.8 months) |
+## Work samples
 
-➡️ All case studies: [matteotascone.github.io/matteo-ai-portfolio](https://matteotascone.github.io/matteo-ai-portfolio/)
+- **[CRM onboarding](https://matteotascone.github.io/matteo-ai-portfolio/en.html#crm)** · Assign a quote request, set a deadline and handle a duplicate at shift change. Includes a team exercise and proposed adoption checks. Interactive simulation with sample data, no live CRM.
+- **[Approval automation](https://matteotascone.github.io/matteo-ai-portfolio/work/approval-automation/en.html)** · Tested the approve, edit and forced-error paths in an n8n and Telegram workflow.
+- **[Source-citing assistant](https://matteotascone.github.io/matteo-ai-portfolio/work/ai-assistant/en.html)** · A demo that cites an enabled page or drafts a question for the team when information is missing.
+- **[Three n8n demos](https://matteotascone.github.io/matteo-ai-portfolio/agencies/en.html)** · Lead routing, missed appointments and weekly reporting. Test runs used sample data with delivery services disconnected.
+- **[Energy calculator](https://matteotascone.github.io/matteo-ai-portfolio/work/energy-calculator/en.html)** · A guesthouse example showing how to discuss estimated savings and payback.
 
-## Core stack & strengths
-
-**Operations & Analysis** — Requirements analysis · Bid & proposal coordination · Cost estimation support · Process optimization · Cross-functional coordination · Problem solving
-
-**Customer Success, Onboarding & Training** — Customer-facing hospitality operations · Italian teaching on Preply
-
-**AI & Automation** — `n8n` · `Python` (research, documentation & verification workflows) · LLM prompting · Human-in-the-loop QA · Microsoft 365 & Excel
-
-## Contact
-
-- 🌐 Live Portfolio: https://matteotascone.github.io/matteo-ai-portfolio/
-- 💼 LinkedIn: https://www.linkedin.com/in/matteo-tascone
-- ✉️ Email: mtascone92@gmail.com
+[mtascone92@gmail.com](mailto:mtascone92@gmail.com) · [LinkedIn](https://www.linkedin.com/in/matteo-tascone) · [GitHub](https://github.com/matteotascone)
