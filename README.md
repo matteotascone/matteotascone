@@ -9,7 +9,9 @@ I’m looking for a role where I can meet customers on site, understand how thei
 ## Experience
 
 - **Leonardo Helicopters** · Three years as a Bid & Proposal Specialist working on international proposals, requirements analysis and coordination across teams. I’m also open to roles in helicopters and aerospace.
-- **Hospitality** · Twelve years in customer-facing operations, including supervisor and manager roles.
+- **G.M.F. Autoricambi** · Three years in car parts, from the warehouse to the sales counter, advising garages and private customers.
+- **Hospitality** · Seven years in London, progressing to Head Waiter at a five-star hotel. I’ve also worked in Scotland, Australia and Italy.
+- **International network** · A year and a half in Thailand in total, with recent connections among programmers, digital creators and digital nomads.
 - **Teaching** · I teach Italian on Preply.
 
 Native Italian speaker with excellent English, gained over 7 years working in London.
